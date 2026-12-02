@@ -2,7 +2,8 @@
   "siteUrl": "https://purple-sky-020d7461e.6.azurestaticapps.net",
   "catalogs": [
     "catalogs/universe-on-the-road-azure-11-2026.json",
-    "catalogs/ignite-azure-11-2026.json"
+    "catalogs/ignite-azure-11-2026.json",
+    "catalogs/ghcp-gh-security-azure-12-2026.json"
   ],
   "liveCatalogs": "https://ghuniverseroadtrip.blob.core.windows.net/catalogs",
   "mediaVersion": 5,
